@@ -230,3 +230,6 @@ venv/
 
 # Environment variables
 .env
+
+data/*.csv
+data/*.sqlite
