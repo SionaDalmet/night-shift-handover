@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Assessment data - keep raw files out of public GitHub
+data/*.csv
+
+# Python environment
+venv/
+
+# Environment variables
+.env
